@@ -6,7 +6,7 @@ void main() {
   IO.println(String.format("Hello and welcome!"));
 
   int a = Integer.parseInt("123");
-    for (int i = 0; i < 10; i++) {
+    for (int i = 0; i < 20; i++) {
         String out = "";
     }
 
