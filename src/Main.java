@@ -5,10 +5,6 @@ void main() {
   // IntelliJ IDEA によるその修正案を確認できます。
   IO.println(String.format("Hello and welcome!"));
 
-  int a = Integer.parseInt("123");
-    for (int i = 0; i < 20; i++) {
-        String out = "";
-    }
 
   for (int i = 1; i <= 5; i++) {
     //TIP <shortcut actionId="Debug"/> を押してコードのデバッグを開始します。<icon src="AllIcons.Debugger.Db_set_breakpoint"/> ブレークポイントを 1 つ設定しましたが、
